@@ -1,10 +1,12 @@
-package com.ksquare.frameflow.service;
+package com.ksquare.frameflow.service.impl;
 
 import com.ksquare.frameflow.dto.request.PackageRequest;
 import com.ksquare.frameflow.dto.response.PackageResponse;
 import com.ksquare.frameflow.entity.FeatureEntity;
 import com.ksquare.frameflow.entity.PackageEntity;
 import com.ksquare.frameflow.repository.PackageRepository;
+import com.ksquare.frameflow.service.PackageService;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

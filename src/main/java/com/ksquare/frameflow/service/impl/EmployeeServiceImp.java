@@ -1,4 +1,4 @@
-package com.ksquare.frameflow.service;
+package com.ksquare.frameflow.service.impl;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -10,6 +10,7 @@ import com.ksquare.frameflow.dto.request.EmployeeRequest;
 import com.ksquare.frameflow.dto.response.EmployeeResponse;
 import com.ksquare.frameflow.entity.Employee;
 import com.ksquare.frameflow.repository.EmployeeRepository;
+import com.ksquare.frameflow.service.EmployeeService;
 
 @Service
 public class EmployeeServiceImp implements EmployeeService {
